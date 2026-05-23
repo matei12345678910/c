@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matei - Web Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">Salut! Sunt Matei</span>
+      <section class="hero">
+        <h1>Web Developer &amp; Minicraft Developer</h1>
+      </section>
+    </header>
+
+    <div class="roles">
+      <div class="role">Web Developer</div>
+      <div class="role">Minicraft Developer</div>
+      <div class="role">UI/UX Cool</div>
+    </div>
+
+    <section class="music-card">
+      <h2>Player muzical</h2>
+      <div class="audio-wrapper">
+        <audio id="page-audio" controls autoplay src="muzica.mp3.mp3"></audio>
+      </div>
+    </section>
+
+    <section class="rps-card">
+      <h2>Joc: Piatră — Hârtie — Foarfecă</h2>
+      <div class="rps-board">
+        <div class="choices">
+          <button data-move="rock">✊ Piatra</button>
+          <button data-move="paper">✋ Hârtie</button>
+          <button data-move="scissors">✂️ Foarfecă</button>
+        </div>
+        <div class="rps-result">
+          <div class="player">Tu: <span class="player-move">—</span></div>
+          <div class="comp">Calculator: <span class="comp-move">—</span></div>
+          <div class="outcome">Alege o opțiune</div>
+          <div class="score">Scor: <span class="player-score">0</span> - <span class="comp-score">0</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="particles" aria-hidden="true"></div>
+  <div id="audio-overlay" class="overlay hidden">
+    <div class="overlay-card">
+      <p>Browserul tău poate bloca autoplay cu sunet. Apasă oriunde pe pagină ca să pornești muzica.</p>
+      <button id="overlay-button">Pornește muzica</button>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
